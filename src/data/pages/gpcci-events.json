@@ -1,0 +1,8 @@
+{
+  "slug": "gpcci-events",
+  "title": "GPCCI Events – GPCCI",
+  "description": "GPCCI Events – GPCCI — German-Pakistan Chamber of Commerce & Industry (GPCCI), Pakistan&#x27;s first European Bilateral chamber promoting trade, economic, and...",
+  "ogImage": "/assets/images/GPCCI_Logo_CYMK_transparent-scaled-330x48.png",
+  "bodyClass": "gp-events-hub",
+  "html": "<section class=\"gp-page-hero\">\r\n      <div class=\"container position-relative\">\r\n        <ul class=\"gp-breadcrumb gp-hero-anim\"><li><a href=\"/\">Home</a></li><li><i class=\"bi bi-chevron-right small opacity-50\"></i></li><li aria-current=\"page\">Events</li></ul>\r\n        <h1 class=\"gp-hero-anim mb-0\">GPCCI Events</h1>\r\n      </div>\r\n    </section><section class=\"gp-section\"><div class=\"container\"><div class=\"row g-4 gp-stagger-grid\"></div></div></section>"
+}
