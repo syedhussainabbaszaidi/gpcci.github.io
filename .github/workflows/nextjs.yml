@@ -3,6 +3,9 @@ name: Deploy Next.js site to GitHub Pages
 on:
   push:
     branches: ["main"]
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -11,8 +14,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: "pages-nextjs"
+  cancel-in-progress: true
 
 jobs:
   build:
