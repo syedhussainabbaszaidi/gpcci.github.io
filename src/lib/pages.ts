@@ -40,7 +40,7 @@ export function getPageData(slug: string): PageData | null {
       ? `${BASE_PATH}${data.ogImage}`
       : data.ogImage;
     data.html = data.html
-      .replace(/(src|href)=(["'])\/assets\//g, `$1=$2${BASE_PATH}/assets/`)
+      .replace(/(src|href)=(["'])\/(?!\/)/g, `$1=$2${BASE_PATH}/`)
       .replace(/url\((['"]?)\/assets\//g, `url($1${BASE_PATH}/assets/`);
   }
   return data;

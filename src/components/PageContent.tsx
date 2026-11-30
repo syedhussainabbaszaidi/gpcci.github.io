@@ -8,6 +8,7 @@ interface PageContentProps {
   bodyClass: string;
 }
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const IMG_EXT_RE = /\.(jpe?g|png|gif|webp|svg)(\?.*)?$/i;
 const DOC_EXT_RE = /\.(pdf|docx?|xlsx?|pptx?|zip)(\?.*)?$/i;
 
@@ -45,7 +46,13 @@ export default function PageContent({ html, bodyClass }: PageContentProps) {
 
     if (href.startsWith("/")) {
       e.preventDefault();
-      router.push(href);
+      const targetPath =
+        BASE_PATH && href.startsWith(BASE_PATH + "/")
+          ? href.slice(BASE_PATH.length)
+          : BASE_PATH && href === BASE_PATH
+            ? "/"
+            : href;
+      router.push(targetPath);
     }
   };
 
